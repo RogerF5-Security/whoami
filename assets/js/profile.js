@@ -89,6 +89,7 @@ window.WHOAMI_PROFILE = {
     ],
     training: [
       "AI Agent Manager Professional Certification (AIAM), Certiprof (13-11-2026; vigencia hasta 13-11-2029).",
+      "KavaCon 2026, 9.ª edición - Certificado de asistencia (3, 5, 11 y 13 de noviembre de 2026; 20 h CPE).",
       "Lifelong Learning 2026, Certiprof (10-11-2026).",
       "Seguridad en Redes de Telecomunicaciones, Technology Core (05-11-2026; 3 horas).",
       "Python Nivel Avanzado, Kinal - Escuela Técnica Superior (23-06-2026; 50 horas).",
@@ -180,6 +181,7 @@ window.WHOAMI_PROFILE = {
     }
   ],
   events: [
+    { title: "KavaCon 2026", year: "2026", role: "Asistente" },
     { title: "Ekoparty 2026", year: "2026", role: "Asistente" },
     { title: "PWN3D! CON 2026", year: "2026", role: "Asistente" },
     { title: "PWN3D! CON 2024", year: "2024", role: "Asistente" },
@@ -239,6 +241,12 @@ window.WHOAMI_PROFILE = {
       "expires": "13 de noviembre de 2029",
       "featured": true,
       "featuredLabel": "Certiprof / Certificación destacada"
+    },
+    {
+      title: "KavaCon 2026 - Certificado de asistencia",
+      issuer: "KavaCon",
+      category: "Asistencia a eventos / 20 h CPE",
+      image: "assets/img/credentials/kavacon-2026-asistencia.jpg"
     },
     {
       "title": "Seguridad en Redes de Telecomunicaciones (2026)",

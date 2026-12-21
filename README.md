@@ -102,6 +102,7 @@ Public contact is routed through professional profiles. Personal phone and email
 ## Certifications And Training
 
 - AI Agent Manager Professional Certification (AIAM), Certiprof (13-11-2026; vigencia hasta 13-11-2029).
+- KavaCon 2026, 9th edition - Attendance certificate (November 3, 5, 11 and 13, 2026; 20 CPE hours).
 - Lifelong Learning 2026, Certiprof (10-11-2026).
 - Seguridad en Redes de Telecomunicaciones, Technology Core (05-11-2026; 3 horas).
 - Python Nivel Avanzado, Kinal - Escuela Técnica Superior (23-06-2026; 50 horas).
@@ -195,6 +196,8 @@ Public contact is routed through professional profiles. Personal phone and email
 
 [![Physical PenTest Fundamentals - Red Team Leaders](assets/img/credentials/red-team-leaders-physical-pentest.jpg)](https://courses.redteamleaders.com/completion/c1eea4297e849180)
 
+[![KavaCon 2026 attendance certificate](assets/img/credentials/kavacon-2026-asistencia.jpg)](assets/img/credentials/kavacon-2026-asistencia.jpg)
+
 [![Ekoparty Security Conference 2026 attendance certificate](assets/img/credentials/ekoparty-2026-asistencia.jpg)](assets/img/credentials/ekoparty-2026-asistencia.jpg)
 
 | Offensive Security with AI | Iniciación al Desarrollo con IA | PWN3DCON Vol. 3 |
@@ -221,6 +224,7 @@ Additional approved visual credentials are included in `assets/img/credentials/`
 
 ### Events Attended
 
+- KavaCon 2026.
 - Ekoparty 2026.
 - PWN3D! CON 2026.
 - PWN3D! CON 2024.
